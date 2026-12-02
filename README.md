@@ -1,29 +1,26 @@
 # Sergey Puchkov
 
-AI Engineering · Machine Learning · LLM Systems
+AI Engineering · Agents · RAG · Evaluation
 
-I build software products and AI systems, with a focus on understanding how their components work and fit together. My interests include model internals, retrieval, AI agents, and reliable engineering: explicit contracts, reproducible experiments, and clear failure handling. My projects range from independently implemented learning algorithms and a small language model to document ingestion infrastructure, an agent runtime, and an application for language learning.
+I build AI systems and the components behind them: language models, retrieval pipelines, agent runtimes, and evaluation tools. My projects cover model training, document search, controlled tool execution, and regression testing. I focus on understanding the implementation, testing failure cases, and documenting what each system can and cannot do.
 
 ## Selected Projects
 
 | Project | Focus |
 | --- | --- |
-| [ML Core](https://github.com/puchkovs/ML-Core) | Independently implemented classical ML algorithms in NumPy, with explicit numerical contracts and reproducible evaluation. |
-| [LLM Core](https://github.com/puchkovs/LLM-Core) | A compact experimental language model with a custom tokenizer, causal Transformer, CPU training, and evaluation. |
-| [Independent RAG Engine](https://github.com/puchkovs/independent-rag-engine) | A modular, local-first engine with document ingestion, parsing, chunking, embeddings, and FTS5 indexing; retrieval and generation are planned. |
-| [Agent Core](https://github.com/puchkovs/agent-core) | A model-agnostic agent runtime with dynamic tool calling, native streaming, MCP, persistent state, and controlled recovery. Alpha v0.1.0; live-verified with Groq GPT-OSS-20B. |
+| [ML Core](https://github.com/puchkovs/ML-Core) | Classical ML algorithms implemented in NumPy, with preprocessing pipelines, cross-validation, and reproducible experiments. |
+| [LLM Core](https://github.com/puchkovs/LLM-Core) | An experimental language model with a custom byte-level BPE tokenizer, a causal Transformer, CPU training, checkpoint recovery, and evaluation. |
+| [Independent RAG Engine](https://github.com/puchkovs/independent-rag-engine) | A local-first RAG engine with document ingestion, hybrid retrieval, optional reranking, cited answers, an HTTP API, and evaluation tools. Alpha; quality validation remains open. |
+| [Agent Core](https://github.com/puchkovs/agent-core) | A Python agent runtime with model-directed tool use, permissions, approvals, streaming, MCP tools, and persistent execution state. |
+| Eval Core (private) | A release candidate for evaluating structured JSON outputs, with schema and reference checks, isolated runs, SQLite results, and regression reports. |
 | [LexReader](https://github.com/puchkovs/lexreader) | A language-learning application combining reading, contextual translation, a personal vocabulary, and spaced repetition. |
-
-Across these projects, I use explicit interfaces, tests, and documented limitations to make behavior easier to inspect and experiments easier to reproduce.
 
 ## Technical Focus
 
-Areas I study and develop through projects, including interests beyond the currently implemented features:
-
-- ML fundamentals and numerical computing.
-- Language models, training and evaluation.
+- Language models and training.
 - Retrieval and knowledge systems.
-- AI agents, tool use and reliable workflows.
+- AI agents, tool calling, and execution control.
+- Evaluation and regression testing.
 
 ## Contacts
 
